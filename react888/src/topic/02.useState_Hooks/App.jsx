@@ -1,10 +1,13 @@
 // import Usestate2 from "./Usestate2";
 
+
+
 // import Arrofobj from "./Arrofobj";
 // import {useState} from "react";
 // import Compo1 from "./Compo1";
 // import Compo2 from "./Compo2";
-import Example from "./Example";
+// import Example from "./Example";
+import Example2 from "./Example2";
 const App = () => {
 // const [count,setCount] = useState(0);
 return(
@@ -20,7 +23,8 @@ return(
     onClickHandler = {() => setCount(count + 1)}
     /> */}
 
-    <Example/>
+    {/* <Example/> */}
+    <Example2/>
 </section>
 );
 };
