@@ -1,12 +1,14 @@
 import Counter from "./Counter";
+import Profile from "./Profile";
+import TodoList from "./TodoList";
 
 const App = () => {
   return (
     <div>
       
-      <Counter
-      coun
-      />
+      <Counter/>
+      <TodoList/>
+      <Profile/>
     </div>
   )
 }
